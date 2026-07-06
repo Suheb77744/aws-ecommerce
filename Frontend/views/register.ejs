@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><title>Create Application Profile</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+    <div class="container mt-4" style="max-width: 550px;">
+        <div class="card shadow p-4">
+            <h3 class="text-center mb-4">Register Cluster Account</h3>
+            <% if(error) { %> <div class="alert alert-danger"><%= error %></div> <% } %>
+            <form action="/register" method="POST">
+                <div class="mb-2"><label class="form-label">Username *</label><input type="text" name="username" class="form-control" required></div>
+                <div class="mb-2"><label class="form-label">Full Name</label><input type="text" name="full_name" class="form-control"></div>
+                <div class="mb-2"><label class="form-label">Email Handle *</label><input type="email" name="email" class="form-control" required></div>
+                <div class="mb-2"><label class="form-label">Password Architecture *</label><input type="password" name="password" class="form-control" required></div>
+                <div class="mb-2"><label class="form-label">Phone Vector</label><input type="text" name="phone" class="form-control"></div>
+                <div class="mb-3"><label class="form-label">Physical Shipping / Billing Address</label><textarea name="address" class="form-control" rows="2"></textarea></div>
+                <button type="submit" class="btn btn-success w-100">Provision Profile Data</button>
+                <div class="text-center mt-3"><a href="/login">Return to Login Gateway</a></div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
